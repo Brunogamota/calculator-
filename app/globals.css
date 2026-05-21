@@ -1,0 +1,77 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body {
+  background-color: #161419;
+  color: #ffffff;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Slider nativo (range) estilizado nas cores da marca */
+input[type="range"].reborn-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2px;
+  background: #2a2730;
+  outline: none;
+}
+
+input[type="range"].reborn-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  background: #f72662;
+  cursor: pointer;
+  border: 0;
+  border-radius: 0;
+}
+
+input[type="range"].reborn-slider::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  background: #f72662;
+  cursor: pointer;
+  border: 0;
+  border-radius: 0;
+}
+
+/* Headings grandes: Archivo tem espaço estreito — abrimos o word-spacing manualmente */
+.headline-spacing {
+  word-spacing: 0.06em;
+  letter-spacing: -0.015em;
+}
+
+.fade-in {
+  animation: fadeIn 300ms ease-out both;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.loading-fade {
+  animation: loadingFade 1200ms ease-in-out both;
+}
+
+@keyframes loadingFade {
+  0% { opacity: 0; transform: translateY(4px); }
+  20% { opacity: 1; transform: translateY(0); }
+  80% { opacity: 1; transform: translateY(0); }
+  100% { opacity: 0; transform: translateY(-4px); }
+}
